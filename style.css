@@ -7,6 +7,8 @@
 html, body {
   width: 100%;
   height: 100%;
+  font-family: "GT Pressura Regular";
+  scroll-behavior: smooth ;
 }
 
 /* @font-face {
@@ -48,10 +50,10 @@ header{
 }
 
 .overlay-container{
-  height: 100%;
+  height: 100vh;
   width: 100%;
   background-color:#E4E4E4;
-  position: fixed;
+  position: relative;
   /* overflow: hidden; */
 }
 
@@ -96,7 +98,7 @@ header p:hover::after{
   display: flex;
   align-items: center;
   justify-content: center;
-  position: fixed;
+  position: absolute;
   top:20%;
   left:35%;
   font-size: 70px;
@@ -121,6 +123,146 @@ header p:hover::after{
     width: 100%;
     object-fit: cover;
     object-position: center;
-     transition: all ease 0.5s;
+    transition: all ease 0.5s;
     pointer-events: none;
+}
+.ball-pointer{
+  height: 2%;
+  width: 1%;
+  border-radius: 100px;
+  background-color: blue;
+  position: fixed;
+  z-index: 999;
+  top:50%;
+  left:50%;
+}
+/* 
+.overlay .overlay-text-container h1{
+  font-size: 30px;
+  color: black;
+  font-family: "GT Pressura Regular";
+  position: relative;
+  top:190%;
+  left:50%;
+
+} */
+
+.page2{
+  height: 100vh;
+  width: 100%;
+  /* background-color: red; */
+  /* position: absolute; */
+  top:100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #E4E4E4;
+  /* z-index: 99999; */
+
+}
+/* .page2 .page2-video{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: all ease 0.5s;
+} */
+.page2-video{
+  height:1000px;
+  width:1850px;
+  position:relative;
+  overflow:hidden;
+  border-radius:10px;
+  /* background:#000; */
+}
+
+.page2-video iframe{
+  position:absolute;
+  top:50%;
+  left:50%;
+  width:110%;
+  height:110%;
+  transform:translate(-50%, -50%);
+  border:none;
+  pointer-events:none;
+  image-rendering:auto;
+}
+.page3{
+  height: 100vh;
+  width: 100%;
+  position: absolute;
+  top:200%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  font-family: "GT Pressura Regular";
+  text-transform: uppercase;
+}
+.page3 h1{
+  font-size: 80px;
+}
+.page3 h6{
+  font-size: 20px;
+}
+.page4{
+  height: 50vh;
+  width: 100%;
+  position: absolute;
+  top:300%;
+
+}
+.page4 h1{
+  font-size: 100px;
+  position: relative;
+  top:20%;
+  overflow: hidden;
+  /* background-color: red; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.page4 h6{
+  font-size: 15px;
+  position: relative;
+  top:0%;
+  overflow: hidden;
+  padding-left: 20px;
+}
+
+.page5{
+  height: 100vh;
+  width: 100%;
+  background-color: saddlebrown;
+  position: absolute;
+  top:350%;
+}
+
+.page5 .boxes{
+  height: 200%;
+  width: 100%;
+  background-color: burlywood;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap:30px;
+  flex-wrap: wrap;
+}
+
+.page5 .boxes .box{
+  height: 880px;
+  width: 900px;
+  background-color: aqua;
+  position: relative;
+  /* overflow: hidden; */
+  /* display: flex; */
+  
+}
+
+.box img{
+  height: 880px;
+  width: 900px;
+
 }
