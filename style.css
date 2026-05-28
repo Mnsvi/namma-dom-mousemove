@@ -19,7 +19,7 @@ html, body {
 header{
     height: 10%;
     width: 100%;
-    background-color: #E4E4E4;
+    background-color: none;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -109,7 +109,7 @@ header p:hover::after{
 .video-container{
     height:320px ;
     width: 230px;
-    border-radius: 10px;
+    border-radius: 10px;  
     top:50%;
     left:50%;
     position:fixed;
@@ -172,6 +172,8 @@ header p:hover::after{
   width:1850px;
   position:relative;
   overflow:hidden;
+  /* object-fit: cover; */
+  /* z-index: 999; */
   border-radius:10px;
   /* background:#000; */
 }
@@ -205,6 +207,19 @@ header p:hover::after{
 }
 .page3 h6{
   font-size: 20px;
+}
+.hover1 img{
+  position: absolute;
+  top:33%;
+  left:40%;
+  overflow: hidden;
+  z-index: 999;
+  /* visibility: hidden; */
+  height: 20%;
+  width: auto;
+  object-fit: cover;
+  opacity: 0;
+
 }
 .page4{
   height: 50vh;
@@ -264,5 +279,4 @@ header p:hover::after{
 .box img{
   height: 880px;
   width: 900px;
-
 }

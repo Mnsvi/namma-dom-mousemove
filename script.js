@@ -3,12 +3,19 @@ let overlay = document.querySelector(".overlay");
 let overlayContainer = document.querySelector(".overlay-container");
 let overlayTextContainer = document.querySelector(".text-container");
 let nav = document.querySelector("header");
-let video = document.querySelector(".video-container");
-let pointer = document.querySelector(".ball-pointer");
+// let video = document.querySelector(".video-container");
+// let pointer = document.querySelector(".ball-pointer");
 let darkmode = document.querySelector(".dark-mode");
 let box = document.querySelectorAll(".box");
 let flag1 = 1
 let flag=1
+let hover1 = document.querySelector(".page3 h1 hover1");
+let hover1Images = document.querySelectorAll(".page3 hover1 img");
+let hover2 = document.querySelector(".page3 h1 hover2");
+let hover2Images = document.querySelectorAll(".page3 hover2 img");
+let index = 0;
+let interval;
+
 menus.addEventListener("click",()=>{
     if(flag){
         overlay.style.top = "0%"
@@ -36,26 +43,18 @@ document.addEventListener("mousemove", (e)=>{
     pointer.style.transform = "translate(70%,70%)"
 
 });
-
-// darkmode.addEventListener("click", ()=>{
-//     if (flag1){
-//         overlayContainer.style.backgroundColor = "#111111"
-//         overlayTextContainer.style.color = "white"
-//         nav.style.backgroundColor = "#111111"
-//         nav.style.color = "white"
-//         darkmode.textContent = "LIGHT MODE"
-//         flag1= 0;
-//     }else{
-//         overlayContainer.style.backgroundColor = "#E4E4E4"
-//         overlayTextContainer.style.color = "black"
-//         nav.style.backgroundColor = "#E4E4E4"
-//         nav.style.color = "black"
-//         darkmode.textContent = "DARK MODE"
-//         flag1 = 1;
-//     }
-// })
 box.forEach(e => {
     e.addEventListener("mouseenter", ()=>{
         e.style.backdropFilter = "blur(10px)"
     })
 });
+
+hover1.addEventListener("mouseenter",()=>{
+    setInterval(() => {
+        hover1Images.forEach((e) => {
+            e.style.opacity = 0
+        });
+        hover1Images.style.opacity = 1;
+        index++;
+    }, 500);
+})
